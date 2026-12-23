@@ -1,0 +1,1322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/mediaQuery.css" />
+    <title>أحمد حسن | مطور واجهات أمامية</title>
+  </head>
+  <body class="m-0">
+    <span class="gear top-50 translate-middle-y p-3 position-fixed">
+      <i class="fa-solid fa-gear"></i>
+    </span>
+
+    <a
+      href="#home"
+      class="active rocket text-decoration-none position-fixed p-4 d-flex justify-content-center align-items-center rounded-circle"
+    >
+      <i class="fa-brands fa-space-awesome fs-xl fg-white"></i>
+    </a>
+    <div class="position-fixed vh-100 top-0 sidbar d-none"></div>
+    <header id="home">
+      <nav class="navbar lg:navbar-expand fg-2 position-fixed fixed-top">
+        <div class="container justify-content-between pt-4 pb-4">
+          <div class="d-flex align-items-center gap-4">
+            <span class="logo px-4 py-3 fs-lg rounded-5">
+              <i class="fa-solid fa-code"></i>
+            </span>
+            <span class="fs-xl fw-bold name"> أحمد حسن </span>
+          </div>
+
+          <button
+            class="btn-icon navbar-toggler"
+            type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog
+            class="drawer dark drawer-end"
+            id="navbarNavAltMarkup"
+            aria-labelledby="navbarNavAltMarkupLabel"
+          >
+            <div class="drawer-header dark">
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="drawer"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="drawer-body">
+              <div class="nav nav-pills navbar-nav ms-auto align-items-center">
+                <a
+                  class="active nav-link fw-semibold"
+                  aria-current="page"
+                  href="#home"
+                  >الرئيسية</a
+                >
+                <a class="nav-link fw-semibold" href="#about">عني</a>
+                <a class="nav-link fw-semibold" href="#works">الأعمال</a>
+                <a class="nav-link fw-semibold" href="#experience">الخبرة</a>
+                <a class="nav-link fw-semibold" href="#opions">التوصيات</a>
+                <a class="nav-link fw-semibold" href="#contact">تواصل</a>
+                <a
+                  href="#"
+                  class="mode dark overflow-hidden text-decoration-none fs-xs fg-white d-flex gap-6 py-1 px-1 rounded-pill"
+                >
+                  <span class="moon p-1 rounded-circle">
+                    <i class="fa-solid fa-moon"></i>
+                  </span>
+
+                  <span class="sun p-1 rounded-circle">
+                    <i class="fa-solid fa-sun"></i>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+
+      <div class="hero vh-100 position-relative">
+        <div
+          class="container d-flex flex-column-reverse lg:flex-row m-auto justify-content-between h-100"
+        >
+          <div
+            class="hero-desc fg-white row-gap-4 d-flex flex-column align-items-start mt-5"
+          >
+            <span
+              class="d-flex justify-content-center align-items-center gap-3 avaiable py-3 px-5 fs-sm rounded-pill"
+            >
+              <span
+                class="circle rounded-circle d-flex justify-content-center align-items-center"
+                ><i class="fa-solid fa-circle"></i
+              ></span>
+              <span class="fw-semibold">متاح للشغل الحر</span>
+            </span>
+            <span class="welcome fg-3 fs-lg fw-semibold">مرحباً، أنا 👋 </span>
+            <h1 class="fs-5xl fw-bold name">أحمد حسن</h1>
+            <span
+              class="mt-5 mb-5 py-4 px-7 job rounded-pill d-flex justify-content-center align-items-center gap-3"
+            >
+              <span
+                class="code rounded-circle p-2 d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-code"></i>
+              </span>
+              <span class="fw-bold">Frontend Developer </span>
+            </span>
+            <p class="fs-lg fg-4 fw-semibold">
+              بحول أفكارك لـ <span class="special">تجارب رقمية مميزة</span>.
+              متخصص في بناء مواقع وتطبيقات ويب حديثة بأحدث التقنيات.
+            </p>
+            <div
+              class="mb-5 w-100 links d-flex justify-content-center align-items-center gap-9"
+            >
+              <a
+                href="#works"
+                class="d-flex justify-content-center align-items-center gap-3 fs-lg fw-semibold text-decoration-none p-6 rounded-9 explore"
+              >
+                <span> استكشف أعمالي</span>
+                <i class="fa-solid fa-arrow-left"></i>
+              </a>
+              <a
+                href="#contact"
+                class="d-flex justify-content-center align-items-center gap-3 fs-lg fw-semibold text-decoration-none p-6 rounded-9 contact"
+              >
+                <span>تواصل معي</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </a>
+            </div>
+            <div
+              class="w-100 skills d-flex flex-wrap justify-content-center align-items-center gap-2"
+            >
+              <div
+                class="next p-4 rounded-9 d-flex justify-content-center align-items-center gap-3"
+              >
+                <i class="fa-solid fa-naira-sign"></i>
+                <span>Next.js</span>
+              </div>
+              <div
+                class="p-4 rounded-9 d-flex justify-content-center align-items-center gap-3"
+              >
+                <i
+                  class="fa-brands fa-tailwind-css"
+                  style="color: rgb(116, 192, 252)"
+                ></i>
+                <span>Tailwind</span>
+              </div>
+              <div
+                class="p-4 rounded-9 d-flex justify-content-center align-items-center gap-3"
+              >
+                <i
+                  class="fa-brands fa-typescript"
+                  style="color: rgb(116, 192, 252)"
+                ></i>
+                <span>TypeScript</span>
+              </div>
+              <div
+                class="p-4 rounded-9 d-flex justify-content-center align-items-center gap-3"
+              >
+                <i
+                  class="fa-brands fa-react"
+                  style="color: rgb(116, 192, 252)"
+                ></i>
+                <span>React</span>
+              </div>
+            </div>
+            <a
+              href="#about"
+              class="mb-5 mouse-layout position-absolute bottom-0 end-50 translate-middle-x"
+            >
+              <span
+                class="mouse border border-1 position-absolute border-subtle-inverse rounded-pill ms-auto bottom-0 end-50 translate-middle-x"
+              >
+                <span
+                  class="rounded-pill mouse-dot position-absolute bottom-50 end-50 translate-middle-x"
+                ></span>
+              </span>
+              <span class="z-3 fg-4 text-mouse position-absolute"
+                >اكتشف المزيد</span
+              >
+            </a>
+          </div>
+          <div
+            class="image d-flex flex-grow-1 justify-content-center lg:justify-content-center flex-grow-1 h-100"
+          >
+            <div class="border-dotted">
+              <div class="border-line rounded-circle">
+                <div class="layout position-absolute rounded-circle">
+                  <img
+                    src="images/heroImage.png"
+                    class="w-100 p-1 rounded-circle"
+                    alt=""
+                  />
+                  <div class="frame-work-icon">
+                    <div
+                      class="react-background position-absolute rounded-7 px-3 py-3 fs-xl"
+                    >
+                      <i class="fa-brands fa-react fg-white"></i>
+                    </div>
+
+                    <div
+                      class="vue-background position-absolute rounded-7 px-3 py-3 fs-xl"
+                    >
+                      <i class="fa-brands fa-vuejs fg-white"></i>
+                    </div>
+                    <div
+                      class="code-background position-absolute rounded-7 px-3 py-3 fs-xl"
+                    >
+                      <i class="fa-solid fa-code fg-white"></i>
+                    </div>
+                    <div
+                      class="figma-background position-absolute rounded-7 px-3 py-3 fs-xl"
+                    >
+                      <i class="fa-brands fa-figma fg-white"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="about" id="about">
+        <div class="container pt-9 pb-9 w-80">
+          <header class="position-relative text-center">
+            <span class="fs-sm">من أنا </span>
+            <h2 class="fw-bold fs-3xl">عن <span>أحمد حسن</span></h2>
+          </header>
+          <div class="body mt-9 gap-6">
+            <div class="what-do">
+              <h3 class="fg-white fw-bold fs-2xl pb-7">
+                بحب أحول الأفكار
+                <span>لواقع رقمي</span>
+              </h3>
+              <p class="fg-4 pb-4 fw-medium fs-lg">
+                مطور واجهات أمامية بخبرة +8 سنوات في بناء تطبيقات ويب حديثة
+                وتصميم تجارب مستخدم استثنائية.
+              </p>
+              <p class="fg-white pb-4 fw-medium fs-lg">
+                بشتغل بأحدث التقنيات زي React و Next.js و TypeScript عشان أقدم
+                حلول عالية الجودة وتعدي التوقعات.
+              </p>
+              <div class="gap-4 cv flex-wrap">
+                <div
+                  class="d-flex justify-content-center align-items-center gap-3 fg-white cv-item py-4 px-6 rounded-pill"
+                >
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <span>حاسبات ومعلومات </span>
+                </div>
+                <div
+                  class="d-flex justify-content-center align-items-center gap-3 fg-white cv-item py-4 px-6 rounded-pill"
+                >
+                  <i class="fa-solid fa-briefcase"></i>
+                  <span>+50 مشروع </span>
+                </div>
+                <div
+                  class="d-flex justify-content-center align-items-center gap-3 fg-white cv-item py-4 px-6 rounded-pill"
+                >
+                  <i class="fa-solid fa-users"></i>
+                  <span>+35 عميل سعيد </span>
+                </div>
+              </div>
+              <div class="my-work mt-8 rounded-7 p-5">
+                <span class="h4">
+                  <span>ما أقدمه </span>
+                  <i class="fa-solid fa-rocket"></i>
+                </span>
+                <div class="pt-4 desc">
+                  <div
+                    class="pb-4 gap-2 d-flex justify-content-start align-items-center"
+                  >
+                    <i class="fa-solid fa-circle"></i>
+                    <span>تطوير تطبيقات ويب متكاملة بـ React & Next.js</span>
+                  </div>
+
+                  <div
+                    class="pb-4 gap-2 d-flex justify-content-start align-items-center"
+                  >
+                    <i class="fa-solid fa-circle"></i>
+                    <span>تصميم واجهات مستخدم حديثة وجذابة </span>
+                  </div>
+
+                  <div
+                    class="pb-4 gap-2 d-flex justify-content-start align-items-center"
+                  >
+                    <i class="fa-solid fa-circle"></i>
+                    <span>تحسين الأداء وسرعة التحميل </span>
+                  </div>
+
+                  <div
+                    class="gap-2 d-flex justify-content-start align-items-center"
+                  >
+                    <i class="fa-solid fa-circle"></i>
+                    <span>تطوير مواقع متوافقة مع جميع الأجهزة </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-infro">
+              <div class="page-code rounded-4 overflow-hidden">
+                <div class="project-name p-4 d-flex align-items-center gap-3">
+                  <div
+                    class="dots d-flex justify-content-center align-items-center gap-1"
+                  >
+                    <i class="fa-solid fa-circle red fs-xs"></i
+                    ><i class="fa-solid fa-circle orange fs-xs"></i
+                    ><i class="fa-solid fa-circle green fs-xs"></i>
+                  </div>
+                  <span class="fg-4">ahmed.js</span>
+                </div>
+                <div class="project-code text-end p-5 rounded-4">
+                  <span class="fg-4">// من أنا باختصار </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="violet">const</span
+                    ><span class="babyblue"> ahmed</span> = <span>&#125;</span>
+                  </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">name</span>:<span class="orange"
+                      >"أحمد حسن"</span
+                    >,
+                  </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">title</span>:<span class="orange"
+                      >"Frontend Developer"</span
+                    >,
+                  </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">experience</span>:
+                    <span class="orange-dark">8</span> +
+                    <span class="orange">"years "</span>,
+                  </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">location</span>:<span class="orange"
+                      >"Cairo, Egypt 🇪🇬"</span
+                    >,
+                  </span>
+
+                  <span class="fg-white">
+                    <span class="d-flex flex-row-reverse gap-1">
+                      <span class="green">skills</span>] :
+                    </span>
+                    <span
+                      class="pe-6 fg-white pb-0 d-flex justify-content-end gap-1"
+                      >,<span class="orange">"React"</span>,
+                      <span class="orange">"Next.js"</span>
+                    </span>
+                    <span
+                      class="pe-6 fg-white pb-0 d-flex justify-content-end gap-1"
+                      >,<span class="orange">"TypeScript"</span>,
+                      <span class="orange">"Tailwind"</span>
+                    </span>
+                    <span> ,[ </span>
+                  </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">passion</span>:<span class="orange"
+                      >"Creating pixel-perfect UIs"</span
+                    >,
+                  </span>
+
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">available</span>:<span class="babyblue"
+                      >true</span
+                    >,
+                  </span>
+
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    <span class="green">hireable</span>:<span class="babyblue"
+                      >true</span
+                    >,
+                  </span>
+                  <span class="fg-white d-flex flex-row-reverse gap-1">
+                    ,{
+                  </span>
+                  <span class="fg-white"
+                    >;<span class="violet">export default </span
+                    ><span class="babyblue">ahmed</span></span
+                  >
+                </div>
+              </div>
+              <div class="infro-work mt-5">
+                <div class="row row-gap-4 r">
+                  <div class="sm:col-6 md:col-4">
+                    <div class="fg-white item rounded-5 text-center p-3">
+                      <h3 class="fw-bold fs-xl">35+</h3>
+                      <span class="fg-4">عميل</span>
+                    </div>
+                  </div>
+                  <div class="sm:col-6 md:col-4">
+                    <div class="fg-white item rounded-5 text-center p-3">
+                      <h3 class="fw-bold fs-xl">8+</h3>
+                      <span class="fg-4">سنوات</span>
+                    </div>
+                  </div>
+                  <div class="sm:col-6 md:col-4">
+                    <div class="fg-white item rounded-5 text-center p-3">
+                      <h3 class="fw-bold fs-xl">50+</h3>
+                      <span class="fg-4">مشروع</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="infro-social d-flex gap-4 mt-5">
+                <div class="fg-white p-3 rounded-7 dribble">
+                  <i class="fa-brands fa-dribbble"></i>
+                </div>
+                <div class="fg-white p-3 rounded-7 twitter">
+                  <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div class="fg-white p-3 rounded-7 linkedin">
+                  <i class="fa-brands fa-linkedin"></i>
+                </div>
+                <div class="fg-white p-3 rounded-7 github">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills position-relative" id="skills">
+        <div class="container pt-9 pb-9 w-80">
+          <header class="position-relative text-center">
+            <span class="fs-sm">ما أتقنه </span>
+            <h2 class="fw-bold fs-3xl">المهارات و <span> التقنيات</span></h2>
+          </header>
+
+          <div class="body mt-10">
+            <div class="row row-gap-9">
+              <div class="md:col-4">
+                <div class="item rounded-5 p-5">
+                  <div
+                    class="name d-flex justify-content-between align-items-center"
+                  >
+                    <span class="h4 fw-bold">React.js </span>
+                    <i class="fa-brands fa-react fs-2xl"></i>
+                  </div>
+                  <div
+                    class="rate-out position-relative rounded-5 overflow-hidden mt-5 mb-5"
+                  >
+                    <div class="rate-in position-absolute rounded-5"></div>
+                  </div>
+                  <p class="fg-4">خبرة متقدمة في بناء تطبيقات React معقدة</p>
+                </div>
+              </div>
+              <div class="md:col-4">
+                <div class="item rounded-5 p-5">
+                  <div
+                    class="name d-flex justify-content-between align-items-center"
+                  >
+                    <span class="h4 fw-bold">Next.js</span>
+                    <i class="fa-solid fa-n fs-2xl"></i>
+                  </div>
+                  <div
+                    class="rate-out position-relative rounded-5 overflow-hidden mt-5 mb-5"
+                  >
+                    <div class="rate-in position-absolute rounded-5"></div>
+                  </div>
+                  <p class="fg-4">تطوير تطبيقات SSR وSSG متقدمة</p>
+                </div>
+              </div>
+              <div class="md:col-4">
+                <div class="item rounded-5 p-5">
+                  <div
+                    class="name d-flex justify-content-between align-items-center"
+                  >
+                    <span class="h4 fw-bold">TypeScript </span>
+                    <i class="fa-solid fa-code fs-2xl"></i>
+                  </div>
+                  <div
+                    class="rate-out position-relative rounded-5 overflow-hidden mt-5 mb-5"
+                  >
+                    <div class="rate-in position-absolute rounded-5"></div>
+                  </div>
+                  <p class="fg-4">كتابة كود آمن ومنظم بشكل احترافي</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row row-gap-9 mt-9 mb-9">
+              <div class="md:col-4">
+                <div class="item rounded-5 p-5">
+                  <div
+                    class="name d-flex justify-content-between align-items-center"
+                  >
+                    <span class="h4 fw-bold">Tailwind CSS </span>
+                    <i class="fa-solid fa-wind fs-2xl"></i>
+                  </div>
+                  <div
+                    class="rate-out position-relative rounded-5 overflow-hidden mt-5 mb-5"
+                  >
+                    <div class="rate-in position-absolute rounded-5"></div>
+                  </div>
+                  <p class="fg-4">تصميم واجهات حديثة بسرعة عالية</p>
+                </div>
+              </div>
+              <div class="md:col-4">
+                <div class="item rounded-5 p-5">
+                  <div
+                    class="name d-flex justify-content-between align-items-center"
+                  >
+                    <span class="h4 fw-bold">Node.js</span>
+                    <i class="fa-brands fa-node-js fs-2xl"></i>
+                  </div>
+                  <div
+                    class="rate-out position-relative rounded-5 overflow-hidden mt-5 mb-5"
+                  >
+                    <div class="rate-in position-absolute rounded-5"></div>
+                  </div>
+                  <p class="fg-4">بناء APIs وخدمات الخلفية</p>
+                </div>
+              </div>
+              <div class="md:col-4">
+                <div class="item rounded-5 p-5">
+                  <div
+                    class="name d-flex justify-content-between align-items-center"
+                  >
+                    <span class="h4 fw-bold">Figma </span>
+                    <i class="fa-brands fa-figma fs-2xl"></i>
+                  </div>
+                  <div
+                    class="rate-out position-relative rounded-5 overflow-hidden mt-5 mb-5"
+                  >
+                    <div class="rate-in position-absolute rounded-5"></div>
+                  </div>
+                  <p class="fg-4">تصميم واجهات احترافية ونماذج تفاعلية</p>
+                </div>
+              </div>
+            </div>
+            <div class="row row-gap-9">
+              <div class="md:col-6 lg:col-3">
+                <div
+                  class="language rounded-5 p-5 d-flex flex-column justify-content-center align-items-center gap-3"
+                >
+                  <i class="fa-brands fa-html5 fs-2xl orange-dark"></i>
+                  <span>HTML5</span>
+                </div>
+              </div>
+              <div class="md:col-6 lg:col-3">
+                <div
+                  class="language rounded-5 p-5 d-flex flex-column justify-content-center align-items-center gap-3"
+                >
+                  <i class="fa-brands fa-css3-alt fs-3xl babyblue"></i>
+                  <span>CSS3</span>
+                </div>
+              </div>
+
+              <div class="md:col-6 lg:col-3">
+                <div
+                  class="language rounded-5 p-5 d-flex flex-column justify-content-center align-items-center gap-3"
+                >
+                  <i class="fa-brands fa-js fs-3xl orange"></i>
+                  <span>JavaScript</span>
+                </div>
+              </div>
+
+              <div class="md:col-6 lg:col-3">
+                <div
+                  class="language rounded-5 p-5 d-flex flex-column justify-content-center align-items-center gap-3"
+                >
+                  <i class="fa-brands fa-git-alt fs-3xl red"></i>
+                  <span>Git</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="works" id="works">
+        <div class="container pt-9 pb-9 w-80">
+          <header class="position-relative text-center">
+            <span class="fs-sm">أعمالي </span>
+            <h2 class="fw-bold fs-3xl">معرض <span> المشاريع</span></h2>
+          </header>
+          <div class="body mt-10">
+            <div
+              class="tab-links d-flex flex-wrap justify-content-center align-items-center gap-4"
+            >
+              <a
+                href="#all"
+                class="all active py-3 px-7 rounded-7 text-decoration-none"
+              >
+                <span class="all e fw-semibold fs-xs">الكل</span>
+              </a>
+              <a
+                href="#web"
+                class="web py-3 px-7 rounded-7 text-decoration-none"
+              >
+                <span class="web fw-semibold fs-xs">مواقع الويب</span>
+              </a>
+              <a
+                href="#apps"
+                class="apps py-3 px-7 rounded-7 text-decoration-none"
+              >
+                <span class="apps fw-semibold fs-xs">التطبيقات</span>
+              </a>
+              <a
+                href="#design"
+                class="design py-3 px-7 rounded-7 text-decoration-none"
+              >
+                <span class="design fw-semibold fs-xs"> التصميم</span>
+              </a>
+              <a
+                href="#commerce"
+                class="commerce text-decoration-none py-3 px-7 rounded-7"
+              >
+                <span class="commerce fw-semibold fs-xs">
+                  التجارة الإلكترونية
+                </span>
+              </a>
+            </div>
+            <div class="works-content mt-9">
+              <div class="row gy-6" id="row-works"></div>
+            </div>
+            <div class="start-new-project d-flex mt-9">
+              <a
+                href="#contact"
+                class="orange py-5 px-9 m-auto rounded-5 d-flex justify-content-center align-items-center gap-5"
+              >
+                <i class="fa-solid fa-rocket fg-white fs-lg"></i>
+                <span class="fg-white fs-lg"> لنبدأ مشروعك القادم </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience position-relative" id="experience">
+        <div class="container pt-9 pb-9 w-80">
+          <header class="position-relative text-center mb-9">
+            <span class="fs-sm">مسيرتي المهنية </span>
+            <h2 class="fw-bold fs-3xl">الخبرة <span> العملية</span></h2>
+          </header>
+          <div class="body pt-9 position-relative">
+            <div class="row">
+              <div class="md:col-6">
+                <div class="exper-card left bg-info p-5 rounded-5">
+                  <div
+                    class="time d-flex justify-content-between align-items-center mb-5"
+                  >
+                    <div class="year py-2 px-4 rounded-4">
+                      <span>2022 - الآن </span>
+                    </div>
+                    <i class="fa-solid fa-briefcase fs-xl"></i>
+                  </div>
+                  <h3 class="h4">مطور واجهات أمامية أول</h3>
+                  <span class="d-block h6 mt-5 mb-5"
+                    >شركة التقنية المتقدمة</span
+                  >
+                  <p class="fs-xs fg-4">
+                    قيادة فريق من 5 مطورين في بناء تطبيقات ويب معقدة باستخدام
+                    React و Next.js. تحسين أداء التطبيقات بنسبة 40% وتطوير نظام
+                    تصميم شامل.
+                  </p>
+                  <ul
+                    class="ps-0 d-flex flex-wrap justify-content-start align-items-start gap-3 fs-xs"
+                  >
+                    <li class="py-1 px-5 rounded-4">React</li>
+                    <li class="py-1 px-5 rounded-4">Next.js</li>
+                    <li class="py-1 px-5 rounded-4">TypeScript</li>
+                    <li class="py-1 px-5 rounded-4">Team Lead</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="row flex-row-reverse mt-5 mb-5">
+              <div class="md:col-6">
+                <div class="exper-card right p-5 rounded-5">
+                  <div
+                    class="time d-flex justify-content-between align-items-center mb-5"
+                  >
+                    <i class="fa-solid fa-laptop-code fs-xl"></i>
+                    <div class="year py-2 px-4 rounded-4">
+                      <span>2020 - 2022</span>
+                    </div>
+                  </div>
+                  <h3 class="h4">مطور Full Stack</h3>
+                  <span class="d-block h6 mt-5 mb-5"
+                    >استوديو الإبداع الرقمي
+                  </span>
+                  <p class="fs-xs fg-4">
+                    تطوير أكثر من 25 موقع ويب وتطبيق للعملاء. العمل على مشاريع
+                    متنوعة من التجارة الإلكترونية إلى المنصات التعليمية باستخدام
+                    MERN Stack.
+                  </p>
+                  <ul
+                    class="ps-0 d-flex flex-wrap justify-content-end align-items-start gap-3 fs-xs"
+                  >
+                    <li class="py-1 px-5 rounded-4">MongoDB</li>
+                    <li class="py-1 px-5 rounded-4">Express</li>
+                    <li class="py-1 px-5 rounded-4">React</li>
+                    <li class="py-1 px-5 rounded-4">Node.js</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="md:col-6">
+                <div class="exper-card left bg-info p-5 rounded-5">
+                  <div
+                    class="time d-flex justify-content-between align-items-center mb-5"
+                  >
+                    <div class="year py-2 px-4 rounded-4">
+                      <span>2019 - 2020 </span>
+                    </div>
+                    <i class="fa-solid fa-code fs-xl"></i>
+                  </div>
+                  <h3 class="h4">مطور واجهات أمامية</h3>
+                  <span class="d-block h6 mt-5 mb-5"
+                    >وكالة التسويق الرقمي
+                  </span>
+                  <p class="fs-xs fg-4">
+                    تطوير واجهات مستخدم تفاعلية ومتجاوبة لحملات تسويقية متعددة.
+                    التعاون مع فريق التصميم لتحويل النماذج إلى تطبيقات عملية.
+                  </p>
+                  <ul
+                    class="ps-0 d-flex flex-wrap justify-content-start align-items-start gap-3 fs-xs"
+                  >
+                    <li class="py-1 px-5 rounded-4">Bootstrap</li>
+                    <li class="py-1 px-5 rounded-4">jQuery</li>
+                    <li class="py-1 px-5 rounded-4">JavaScript</li>
+                    <li class="py-1 px-5 rounded-4">HTML/CSS</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="row flex-row-reverse mt-5 mb-5">
+              <div class="md:col-6">
+                <div class="exper-card right p-5 rounded-5">
+                  <div
+                    class="time d-flex justify-content-between align-items-center mb-5"
+                  >
+                    <i class="fa-solid fa-graduation-cap fs-xl"></i>
+                    <div class="year py-2 px-4 rounded-4">
+                      <span>2018 - 2019 </span>
+                    </div>
+                  </div>
+                  <h3 class="h4">متدرب تطوير ويب</h3>
+                  <span class="d-block h6 mt-5 mb-5"
+                    >شركة البرمجيات الذكية
+                  </span>
+                  <p class="fs-xs fg-4">
+                    برنامج تدريبي مكثف لمدة عام في تطوير الويب. تعلم أساسيات
+                    البرمجة وأفضل الممارسات والعمل على مشاريع حقيقية تحت إشراف
+                    مطورين محترفين.
+                  </p>
+                  <ul
+                    class="ps-0 d-flex flex-wrap justify-content-end align-items-start gap-3 fs-xs"
+                  >
+                    <li class="py-1 px-5 rounded-4">Git</li>
+                    <li class="py-1 px-5 rounded-4">APIs</li>
+                    <li class="py-1 px-5 rounded-4">Responsive Design</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="footer d-flex justify-content-around align-items-center flex-wrap gap-5"
+          >
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center gap-3 rounded-5"
+            >
+              <div
+                class="icon p-5 rounded-5 d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-award fs-lg fg-white"></i>
+              </div>
+              <div
+                class="mt-4 d-flex flex-column justify-content-center align-items-center gap-2"
+              >
+                <h4 class="fw-semibold">شهادات معتمدة</h4>
+                <span class="fg-4">AWS Certified Developer </span>
+                <span class="fg-4">Google UX Design Professional </span>
+              </div>
+            </div>
+
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center gap-3 rounded-5"
+            >
+              <div
+                class="icon p-5 rounded-5 d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-users fs-lg fg-white"></i>
+              </div>
+              <div
+                class="mt-4 d-flex flex-column justify-content-center align-items-center gap-1"
+              >
+                <h4 class="fw-semibold">فرق العمل</h4>
+                <span class="fg-4">خبرة في العمل مع فرق متعددة </span>
+                <span class="fg-4">التخصصات والثقافات </span>
+              </div>
+            </div>
+
+            <div
+              class="item d-flex flex-column justify-content-center align-items-center gap-1 rounded-5"
+            >
+              <div
+                class="icon p-5 rounded-5 d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-lightbulb fs-lg fg-white"></i>
+              </div>
+              <div
+                class="mt-4 d-flex flex-column justify-content-center align-items-center gap-1"
+              >
+                <h4 class="fw-semibold">الابتكار</h4>
+                <span class="fg-4">دائماً أبحث عن طرق جديدة </span>
+                <span class="fg-4">لحل المشاكل التقنية </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="opions position-relative" id="opions">
+        <div class="container pt-9 pb-9 w-80">
+          <header class="position-relative text-center mb-9">
+            <span class="fs-sm">آراء العملاء </span>
+            <h2 class="fw-bold fs-3xl">ماذا يقول <span> العملاء</span></h2>
+          </header>
+          <div class="body">
+            <div
+              class="carousel-opion d-flex justify-content-between align-items-center gap-5"
+            >
+              <div
+                class="scroll-left p-6 d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-angle-right fs-md"></i>
+              </div>
+              <div class="opion-container">
+                <div class="row overflow-y-hidden gy-9"></div>
+              </div>
+              <div
+                class="scroll-right p-6 d-flex justify-content-center align-items-center"
+              >
+                <i class="fa-solid fa-angle-left fs-md"></i>
+              </div>
+            </div>
+            <div
+              class="mt-6 dots d-flex justify-content-center w-100 align-items-center gap-2"
+            >
+              <i id="0" class="active fa-solid fa-circle fs-xs"></i>
+              <i id="1" class="fa-solid fa-circle fs-xs"></i>
+              <i id="2" class="fa-solid fa-circle fs-xs"></i>
+              <i id="3" class="fa-solid fa-circle fs-xs"></i>
+            </div>
+
+            <div
+              class="mt-9 pt-8 pb-8 new-job d-flex flex-column justify-content-center align-items-center gap-3 rounded-9"
+            >
+              <h4>جاهز تبدأ مشروعك؟</h4>
+              <p class="fg-4">يلا نشتغل سوا عشان نحول أفكارك لواقع مبهر</p>
+              <div
+                class="d-flex flex-wrap justify-content-center align-items-center gap-5"
+              >
+                <a
+                  href="#contact"
+                  class="py-5 px-9 rounded-5 new-contact fg-white fs-sm fw-semibold"
+                >
+                  تواصل معي الآن
+                </a>
+                <a
+                  href="#works"
+                  class="new-work py-5 px-9 rounded-5 fs-sm fw-semibold"
+                >
+                  شاهد المزيد من الأعمال</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="personal-work-infro pt-9 pb-9">
+        <div class="container pt-9 pb-9">
+          <div class="row">
+            <div class="sm:col-6 md:col-3">
+              <div
+                class="item d-flex flex-column justify-content-center align-items-center"
+              >
+                <div class="icon py-6 px-5 rounded-7">
+                  <i class="fa-solid fa-diagram-project fg-white fs-2xl"></i>
+                </div>
+
+                <h4 class="h1 fw-bold pt-2">50+</h4>
+                <span class="fg-4">مشروع مكتمل </span>
+              </div>
+            </div>
+
+            <div class="sm:col-6 md:col-3">
+              <div
+                class="item d-flex flex-column justify-content-center align-items-center"
+              >
+                <div class="icon py-6 px-5 rounded-7">
+                  <i class="fa-solid fa-users fs-2xl fg-white"></i>
+                </div>
+
+                <h4 class="h1 fw-bold pt-2">35+</h4>
+                <span class="fg-4"> عميل سعيد </span>
+              </div>
+            </div>
+
+            <div class="sm:col-6 md:col-3">
+              <div
+                class="item d-flex flex-column justify-content-center align-items-center"
+              >
+                <div class="icon py-6 px-5 rounded-7">
+                  <i class="fa-solid fa-clock fs-2xl fg-white"></i>
+                </div>
+
+                <h4 class="h1 fw-bold pt-2">8+</h4>
+                <span class="fg-4">سنوات خبرة </span>
+              </div>
+            </div>
+
+            <div class="sm:col-6 md:col-3">
+              <div
+                class="item d-flex flex-column justify-content-center align-items-center"
+              >
+                <div class="icon py-6 px-5 rounded-7">
+                  <i class="fa-solid fa-trophy fs-2xl fg-white"></i>
+                </div>
+
+                <h4 class="h1 fw-bold pt-2">12+</h4>
+                <span class="fg-4">جائزة وتقدير </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact position-relative" id="contact">
+        <div class="container pt-9 pb-9 w-80">
+          <header class="position-relative text-center mb-9">
+            <span class="fs-sm">تواصل معي </span>
+            <h2 class="fw-bold fs-3xl">يلا نبدأ <span> مشروعك</span></h2>
+          </header>
+          <p class="fg-4 text-center">
+            عندك فكرة مشروع؟ تعالى نتكلم ونحولها لواقع
+          </p>
+
+          <div class="body mt-9">
+            <div class="row gy-5">
+              <div class="lg:col-6">
+                <div class="contact-infro d-flex flex-column gap-5">
+                  <a
+                    href="mailto:ahmed@example.com"
+                    class="item-contact rounded-5 p-6 d-flex justify-content-start align-items-start gap-7"
+                  >
+                    <div class="icon p-3 py-4 rounded-5">
+                      <i class="fa-solid fa-envelope fs-xl"></i>
+                    </div>
+                    <div class="item-desc">
+                      <h5 class="fg-4">البريد الإلكتروني</h5>
+                      <p class="fw-semibold mb-0">ahmed@example.com</p>
+                      <span class="fg-4 fs-xs"> جاهز للرد خلال 24 ساعة </span>
+                    </div>
+                  </a>
+
+                  <a
+                    href="tel:+201012345678"
+                    class="item-contact rounded-5 p-6 d-flex justify-content-start align-items-start gap-7"
+                  >
+                    <div class="icon p-3 py-4 rounded-5">
+                      <i class="fa-solid fa-phone fs-xl"></i>
+                    </div>
+                    <div class="item-desc">
+                      <h5 class="fg-4">رقم الهاتف</h5>
+                      <p class="fw-semibold mb-0">+20 10 1234 5678</p>
+                      <span class="fg-4 fs-xs">
+                        متاح من 9 صباحاً - 5 مساءً
+                      </span>
+                    </div>
+                  </a>
+
+                  <a
+                    href="mailto:ahmed@example.com"
+                    class="item-contact rounded-5 p-6 d-flex justify-content-start align-items-start gap-7"
+                  >
+                    <div class="icon p-3 py-4 rounded-5">
+                      <i class="fa-solid fa-location-dot fs-xl"></i>
+                    </div>
+                    <div class="item-desc">
+                      <h5 class="fg-4">الموقع</h5>
+                      <p class="fw-semibold mb-0">القاهرة، مصر</p>
+                      <span class="fg-4 fs-xs"> متاح للعمل عن بعد </span>
+                    </div>
+                  </a>
+                  <div class="follow p-9 rounded-5">
+                    <h5 class="text-center h3 fw-bold mb-6">تابعني على</h5>
+                    <ul
+                      class="d-flex justify-content-center align-items-center gap-4"
+                    >
+                      <li>
+                        <a href="#"
+                          ><i class="fa-brands fa-behance fs-xl"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i class="fa-solid fa-basketball fs-xl"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i class="fa-brands fa-twitter fs-xl"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i class="fa-brands fa-linkedin fs-xl"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a href="#"
+                          ><i class="fa-brands fa-github fs-xl"></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-6">
+                <div class="form">
+                  <form action="" class="p-9 rounded-5">
+                    <div class="form-field">
+                      <label for="name" class="form-label fg-white"
+                        >الاسم الكامل
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="name"
+                        placeholder="ادخل اسمك كامل"
+                      />
+                      <div class="form-text"></div>
+                    </div>
+
+                    <div class="form-field">
+                      <label for="email" class="form-label fg-white"
+                        >البريد الإلكتروني
+                      </label>
+                      <input
+                        type="email"
+                        class="form-control text-end"
+                        id="email"
+                        placeholder="example@gmail.com"
+                      />
+                      <div class="form-text"></div>
+                    </div>
+
+                    <div class="form-field">
+                      <label for="phone" class="form-label fg-white"
+                        >رقم الهاتف
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        dir="ltr"
+                        id="phone"
+                        placeholder="+20 10 XXXX XXXX"
+                      />
+                      <div class="form-text"></div>
+                    </div>
+
+                    <div class="position-relative type">
+                      <label
+                        for="sizesSelectDefault"
+                        class="form-label fg-white"
+                        >نوع المشروع
+                      </label>
+                      <select class="form-control" id="sizesSelectDefault">
+                        <option selected hidden disabled value="">
+                          اختر نوع المشروع
+                        </option>
+                        <option
+                          value="
+                        موقع ويب
+                      "
+                        >
+                          موقع ويب
+                        </option>
+                        <option
+                          value="
+                        تطبيق ويب
+                      "
+                        >
+                          تطبيق ويب
+                        </option>
+                        <option
+                          value="
+                        تطبيق جوال
+                      "
+                        >
+                          تطبيق جوال
+                        </option>
+
+                        <option
+                          value="
+                        تصميم UI/UX
+                      "
+                        >
+                          تصميم UI/UX
+                        </option>
+
+                        <option
+                          value="
+                        استشارة تقنية
+                      "
+                        >
+                          استشارة تقنية
+                        </option>
+                      </select>
+                      <i class="fa-solid fa-angle-down position-absolute"></i>
+                    </div>
+
+                    <div class="position-relative price mt-4 mb-4">
+                      <label
+                        for="sizesSelectDefault"
+                        class="form-label fg-white"
+                        >الميزانية المتوقعة
+                      </label>
+                      <select class="form-control" id="sizesSelectDefault">
+                        <option>اختر الميزانية</option>
+                        <option
+                          value="
+                      
+                        أقل من 20,000 جنيه
+                      
+                      "
+                        >
+                          أقل من 20,000 جنيه
+                        </option>
+                        <option
+                          value="
+                       
+                        20,000 - 50,000 جنيه
+                      
+                      "
+                        >
+                          20,000 - 50,000 جنيه
+                        </option>
+                        <option
+                          value="
+                       
+                        50,000 - 100,000 جنيه
+                      
+                      "
+                        >
+                          50,000 - 100,000 جنيه
+                        </option>
+
+                        <option
+                          value="
+                       
+                        أكثر من 100,000 جنيه
+                      
+                      "
+                        >
+                          أكثر من 100,000 جنيه
+                        </option>
+                      </select>
+                      <i class="fa-solid fa-angle-down position-absolute"></i>
+                    </div>
+
+                    <div>
+                      <label for="desc" class="form-label fg-white"
+                        >تفاصيل المشروع
+                      </label>
+                      <textarea
+                        class="form-control form-control-lg"
+                        rows="5"
+                        style="resize: none"
+                        id="desc"
+                        placeholder="احكيلي تفاصيل مشروعك..."
+                        aria-label="Large textarea example"
+                      ></textarea>
+                      <div class="form-text"></div>
+                    </div>
+
+                    <div class="w-100 mt-5">
+                      <button
+                        type="submit"
+                        class="w-100 btn btn-solid d-flex justify-content-center align-items-center gap-3 p-5 fg-white"
+                      >
+                        <span>
+                          <i class="fa-solid fa-paper-plane"></i>
+                          ابعت الرسالة
+                        </span>
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer pt-5 pb-4">
+      <div class="container w-80">
+        <div class="row gy-4 justify-content-center align-items-center pb-6">
+          <div class="md:col-5">
+            <div class="d-flex align-items-center gap-4">
+              <span class="logo px-4 py-3 fs-lg rounded-5">
+                <i class="fa-solid fa-code"></i>
+              </span>
+              <span class="fs-xl fw-bold name"> أحمد حسن </span>
+            </div>
+
+            <p class="footer-desc mb-4 fg-4">
+              أؤمن بأن البرمجة فن. هدفي مش بس كتابة كود، بل خلق تجربة مستخدم
+              سلسة بتسيب أثر. بدمج التصميم الجمالي مع الأداء القوي عشان أقدم
+              منتج نهائي متكامل.
+            </p>
+
+            <a
+              href="#"
+              class="cv-card d-inline-flex align-items-center gap-3 p-5 rounded-5 text-decoration-none mb-4"
+            >
+              <span
+                class="cv-icon d-inline-flex align-items-center justify-content-center rounded-2 p-2"
+              >
+                <i class="fa-solid fa-file-arrow-down fs-lg"></i>
+              </span>
+              <div class="text-start">
+                <small class="d-block cv-subtitle fg-4">تعرف على خبراتي</small>
+                <span class="fw-bold cv-title">حمل السيرة الذاتية (CV)</span>
+              </div>
+              <i class="fa-solid fa-arrow-left ms-2 cv-arrow fg-4"></i>
+            </a>
+
+            <!-- حالة العمل الحالية -->
+            <div class="current-status d-flex align-items-center gap-2">
+              <span class="status-dot rounded-circle"></span>
+              <p
+                class="mb-0 small fg-4 d-flex justify-content-center align-items-center gap:3"
+              >
+                <span> أعمل حالياً على: </span>
+                <a href="#" class="status-link text-decoration-underline"
+                  >مشروع SaaS لإدارة الفريق</a
+                >
+              </p>
+            </div>
+          </div>
+          <div class="md:col-7">
+            <div class="row">
+              <div class="md:col-3">
+                <h6 class="footer-heading fw-bold mb-3">روابط سريعة</h6>
+                <ul
+                  class="list-unstyled footer-links d-flex flex-column gap-2 mb-0"
+                >
+                  <li><a href="#" class="text-decoration-none fg-4">الرئيسية</a></li>
+                  <li><a href="#" class="text-decoration-none fg-4">عني</a></li>
+                  <li><a href="#" class="text-decoration-none fg-4">الأعمال</a></li>
+                  <li><a href="#" class="text-decoration-none fg-4">الخبرة</a></li>
+                  <li><a href="#" class="text-decoration-none fg-4">التوصيات</a></li>
+                  <li><a href="#" class="text-decoration-none fg-4">تواصل</a></li>
+                </ul>
+              </div>
+
+              <div class="md:col-3">
+                <h6 class="footer-heading fw-bold mb-3">الخدمات</h6>
+                <ul
+                  class="list-unstyled footer-links d-flex flex-column gap-2 mb-0"
+                >
+                  <li>
+                    <a href="#" class="text-decoration-none fg-4">تطوير الويب</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none fg-4">تطوير التطبيقات</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none fg-4">تصميم UI/UX</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none fg-4"
+                      >الاستشارات التقنية</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none fg-4">تحسين الأداء</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none fg-4">الصيانة والدعم</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider fg-4" />
+        <div class="footer-bottom text-start pt-5 pb-5">
+          <p class="mb-0 small fg-4">© 2025 أحمد حسن. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="js/bootstrap.bundle.min.js" type="module"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

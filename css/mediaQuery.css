@@ -1,0 +1,84 @@
+@media screen and (max-width: 1023px) {
+  .nav-pills {
+    width: 100%;
+  }
+  .nav-pills .nav-link.active {
+    border-bottom: 0px solid transparent;
+    border-right: 3px solid #eb980b;
+    border-top-left-radius: 2px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-top-right-radius: 2px;
+  }
+  .hero {
+    min-height: 1100px;
+    width: 100%;
+  }
+  .hero .image .layout {
+    left: 12%;
+  }
+  .hero-desc {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+  .hero-desc .skills {
+    margin-bottom: 50px;
+  }
+  .sidbar {
+    width: 40%;
+  }
+  .about .body {
+    flex-direction: column;
+  }
+  .about .body .about-infro {
+    width: 100%;
+  }
+  .about .infro-social {
+    justify-content: center;
+  }
+}
+
+@media (width >= 1024px) {
+  .lg\:container,
+  .md\:container,
+  .sm\:container,
+  .container {
+    max-width: 90%;
+  }
+}
+@media screen and (max-width: 767px) {
+  .sidbar {
+    width: 50%;
+  }
+  .experience .body::before,
+  .experience .body .exper-card.left::before,
+  .experience .body .exper-card.left::after,
+  .experience .body .exper-card.right::before,
+  .experience .body .exper-card.right::after {
+    display: none;
+  }
+  .experience .body .exper-card.left,
+  .experience .body .exper-card.right {
+    margin-inline: 0;
+  }
+}
+@media screen and (max-width: 498px) {
+  .sidbar {
+    width: 80%;
+  }
+}
+/* @media screen and (max-width:530px) {
+  .hero .border-dotted{
+    width: 300px;
+    height: 300px;
+  }
+  .hero .image .border-line{
+    width: 250px ;
+    height: 250px;
+  }
+  .hero .image .layout{
+    width: 200px;
+    height: 200px;
+  }
+} */
